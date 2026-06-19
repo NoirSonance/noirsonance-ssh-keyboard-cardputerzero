@@ -1,0 +1,45 @@
+{
+  "package_name": "noirsonance-ssh-keyboard",
+  "version": "1.1.0",
+  "app_name": "SSH Keyboard",
+  "bin_name": "noirsonance-ssh-keyboard-app",
+  "title": "NoirSonance SSH Keyboard",
+  "summary": "Use any SSH terminal as a keyboard for Cardputer Zero.",
+  "description": "A secure local SSH-to-uinput keyboard relay with an on-device setup guide, editable exit chord, and support for arrows, modifiers, navigation keys and normal typing.",
+  "runtime": "legacy-deb-only",
+  "categories": ["Utilities", "Development"],
+  "license": "MIT",
+  "source_repo": "https://github.com/NoirSonance/noirsonance-ssh-keyboard-cardputerzero",
+  "icon": "packaging/icon.png",
+  "permissions": {
+    "microphone": false,
+    "audio_output": false,
+    "network": false,
+    "filesystem": "app-config-only",
+    "keyboard_input": true,
+    "background_service": true,
+    "external_hardware": false
+  },
+  "caps": ["keyboard", "filesystem", "background_service"],
+  "store": {
+    "summary": "Turn an SSH session into your Cardputer Zero keyboard.",
+    "description": "No extra network port and no replacement of existing USB or CardKB input. Open the app for connection instructions and to customize the relay exit chord.",
+    "categories": ["Utilities", "Development"],
+    "license": "MIT",
+    "source_repo": "https://github.com/NoirSonance/noirsonance-ssh-keyboard-cardputerzero",
+    "icon": "packaging/icon.png",
+    "screenshots": [
+      "packaging/store/screenshots/home.png",
+      "packaging/store/screenshots/customize.png"
+    ],
+    "permissions": {
+      "microphone": false,
+      "audio_output": false,
+      "network": false,
+      "filesystem": "app-config-only",
+      "keyboard_input": true,
+      "background_service": true,
+      "external_hardware": false
+    }
+  }
+}
